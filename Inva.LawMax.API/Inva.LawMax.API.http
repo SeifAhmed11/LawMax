@@ -1,0 +1,6 @@
+@Inva.LawMax.API_HostAddress = http://localhost:5274
+
+GET {{Inva.LawMax.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

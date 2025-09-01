@@ -1,0 +1,33 @@
+# Visual Studio files
+.vs/
+*.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+build/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Tt]emp/
+
+# .NET specific
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Visual Studio Code
+.vscode/
+
+# Others
+*.tmp
+*.temp
+*.bak
+*.log
+*.vsidx
